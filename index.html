@@ -337,7 +337,7 @@
       let sent = false;
       if(WEBHOOK_URL){
         try{
-          const resp = await fetch(WEBHOOK_URL, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(payload)});
+          const resp = await await fetch(WEBHOOK_URL, {method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(payload)});
           sent = resp.ok;
         }catch(err){ sent = false; }
       }
@@ -400,4 +400,5 @@
       or attach it to a ::before overlay for better readability.
   -->
 </body>
+
 </html>
