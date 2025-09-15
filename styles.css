@@ -1,0 +1,144 @@
+/* ===== Background image + readability overlay ===== */
+body {
+  background: url('background.jpg') center/cover fixed no-repeat;
+  color: #e9eefc; /* global text color on dark bg */
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial, "Noto Sans", sans-serif;
+  position: relative;
+  min-height: 100dvh;
+}
+
+/* Darken the image slightly so text pops */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 8, 18, 0.45);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Layout containers sit above the overlay */
+.header, .wrap { position: relative; z-index: 1; }
+
+/* ===== Header / Wrapper ===== */
+.header {
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(8px);
+  padding: 10px 16px;
+  background: rgba(5, 8, 18, 0.55);
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+.wrap {
+  max-width: 940px;
+  margin: 0 auto;
+  padding: 32px 16px 80px;
+}
+
+/* ===== Cards ===== */
+.card {
+  background: rgba(8, 12, 26, 0.72);
+  border: 1px solid rgba(255,255,255,0.14);
+  border-radius: 18px;
+  padding: 22px;
+  margin: 18px 0;
+  color: #f3f6ff; /* ensure text inside cards is light */
+}
+
+/* ===== Typography ===== */
+h1 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #ffffff;
+}
+
+.qtitle {
+  font-weight: 700;
+  font-size: 1.05rem;
+  line-height: 1.35;
+  color: #ffffff;
+}
+
+.muted {
+  color: rgba(233, 238, 252, 0.78);
+  font-size: 0.95rem;
+}
+
+.req { color: #ffb4c0; }
+
+/* ===== Buttons ===== */
+.btn {
+  border-radius: 14px;
+  padding: 10px 14px;
+  border: 1px solid rgba(255,255,255,0.25);
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+}
+.btn.primary { background: #6ea8ff; color: #0a122b; border: none; }
+.btn.ghost { background: transparent; }
+.btn.danger { background: #ef4444; color: #2c0a0a; border: none; }
+
+.btn:focus-visible {
+  outline: 2px solid #8cbcff;
+  outline-offset: 2px;
+}
+
+/* ===== Options (radio groups) ===== */
+.options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.opt {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 10px 12px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.18);
+  border-radius: 12px;
+  color: #ffffff; /* ensure label text is visible */
+}
+
+.opt input {
+  accent-color: #6ea8ff;
+}
+
+/* ===== Inputs / Textareas ===== */
+textarea,
+input[type="text"] {
+  width: 100%;
+  min-height: 96px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.25);
+  background: rgba(12, 18, 36, 0.6);
+  color: #ffffff; /* visible text */
+  padding: 12px 14px;
+}
+
+textarea::placeholder,
+input[type="text"]::placeholder {
+  color: rgba(233, 238, 252, 0.6);
+}
+
+textarea:focus,
+input[type="text"]:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(110,168,255,0.35);
+  border-color: #8cbcff;
+}
+
+/* ===== Notices ===== */
+.notice {
+  margin-top: 10px;
+  font-weight: 600;
+  color: #c0ffe0; /* success-ish default */
+}
+.notice[data-state="warn"] { color: #ffd1d6; }
+
+/* Utility */
+.inline { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }

@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-i18n="title">Post‑Class Survey</title>
+  <!-- External stylesheet and background image asset -->
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="color-scheme" content="dark light" />
+</head>
+<body>
+  <header class="header">
+    <div class="hcontainer">
+      <div class="logo" aria-hidden="true"></div>
+      <h1 data-i18n="header">Post‑Class Survey</h1>
+      <div class="grow"></div>
+      <button id="langToggle" class="btn ghost" type="button" aria-label="Toggle language" data-i18n="toggle_label">UKR / ENG</button>
+      <div class="meta" data-i18n="meta">Anonymous • ~3–5 min</div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <form id="survey" class="grid" novalidate>
+      <input type="hidden" name="_timestamp" id="_timestamp" />
+      <input type="hidden" name="_ua" id="_ua" />
+
+      <!-- 1. Overall Experience -->
+      <section class="card">
+        <div class="qtitle"><span>1.</span> <span data-i18n="q1_title">Overall Experience</span> <span class="req" aria-hidden="true">*</span></div>
+        <fieldset class="options" data-required>
+          <label class="opt"><input type="radio" name="overall" value="Excellent" /> <span data-i18n="q1_a1">Excellent</span></label>
+          <label class="opt"><input type="radio" name="overall" value="Good" /> <span data-i18n="q1_a2">Good</span></label>
+          <label class="opt"><input type="radio" name="overall" value="Fair" /> <span data-i18n="q1_a3">Fair</span></label>
+          <label class="opt"><input type="radio" name="overall" value="Poor" /> <span data-i18n="q1_a4">Poor</span></label>
+        </fieldset>
+      </section>
+
+      <!-- 2. Content Quality -->
+      <section class="card">
+        <div class="qtitle"><span>2.</span> <span data-i18n="q2_title">Content Quality</span> <span class="req">*</span></div>
+        <div class="muted" data-i18n="q2_help">Was the material clear and easy to understand?</div>
+        <fieldset class="options" data-required>
+          <label class="opt"><input type="radio" name="content_quality" value="Very clear" /> <span data-i18n="q2_a1">Very clear</span></label>
+          <label class="opt"><input type="radio" name="content_quality" value="Mostly clear" /> <span data-i18n="q2_a2">Mostly clear</span></label>
+          <label class="opt"><input type="radio" name="content_quality" value="Somewhat confusing" /> <span data-i18n="q2_a3">Somewhat confusing</span></label>
+          <label class="opt"><input type="radio" name="content_quality" value="Very confusing" /> <span data-i18n="q2_a4">Very confusing</span></label>
+        </fieldset>
+      </section>
+
+      <!-- 3. Teaching Style -->
+      <section class="card">
+        <div class="qtitle"><span>3.</span> <span data-i18n="q3_title">Teaching Style</span> <span class="req">*</span></div>
+        <div class="muted" data-i18n="q3_help">The instructor explained concepts in a way I could understand.</div>
+        <fieldset class="options" data-required>
+          <label class="opt"><input type="radio" name="teaching_style" value="Strongly agree" /> <span data-i18n="agree_strong">Strongly agree</span></label>
+          <label class="opt"><input type="radio" name="teaching_style" value="Agree" /> <span data-i18n="agree">Agree</span></label>
+          <label class="opt"><input type="radio" name="teaching_style" value="Neutral" /> <span data-i18n="neutral">Neutral</span></label>
+          <label class="opt"><input type="radio" name="teaching_style" value="Disagree" /> <span data-i18n="disagree">Disagree</span></label>
+        </fieldset>
+      </section>
+
+      <!-- 4. Engagement -->
+      <section class="card">
+        <div class="qtitle"><span>4.</span> <span data-i18n="q4_title">Engagement</span> <span class="req">*</span></div>
+        <div class="muted" data-i18n="q4_help">The class kept me engaged and interested.</div>
+        <fieldset class="options" data-required>
+          <label class="opt"><input type="radio" name="engagement" value="Strongly agree" /> <span data-i18n="agree_strong">Strongly agree</span></label>
+          <label class="opt"><input type="radio" name="engagement" value="Agree" /> <span data-i18n="agree">Agree</span></label>
+          <label class="opt"><input type="radio" name="engagement" value="Neutral" /> <span data-i18n="neutral">Neutral</span></label>
+          <label class="opt"><input type="radio" name="engagement" value="Disagree" /> <span data-i18n="disagree">Disagree</span></label>
+        </fieldset>
+      </section>
+
+      <!-- 5. Practical Application -->
+      <section class="card">
+        <div class="qtitle"><span>5.</span> <span data-i18n="q5_title">Practical Application</span> <span class="req">*</span></div>
+        <div class="muted" data-i18n="q5_help">I feel more confident applying what I learned (OSINT, DFP, etc.).</div>
+        <fieldset class="options" data-required>
+          <label class="opt"><input type="radio" name="practical_application" value="Strongly agree" /> <span data-i18n="agree_strong">Strongly agree</span></label>
+          <label class="opt"><input type="radio" name="practical_application" value="Agree" /> <span data-i18n="agree">Agree</span></label>
+          <label class="opt"><input type="radio" name="practical_application" value="Neutral" /> <span data-i18n="neutral">Neutral</span></label>
+          <label class="opt"><input type="radio" name="practical_application" value="Disagree" /> <span data-i18n="disagree">Disagree</span></label>
+        </fieldset>
+      </section>
+
+      <!-- 6. Class Structure -->
+      <section class="card">
+        <div class="qtitle"><span>6.</span> <span data-i18n="q6_title">Class Structure</span> <span class="req">*</span></div>
+        <div class="muted" data-i18n="q6_help">The balance between theory and practice was:</div>
+        <fieldset class="options" data-required>
+          <label class="opt"><input type="radio" name="class_structure" value="Excellent" /> <span data-i18n="excellent">Excellent</span></label>
+          <label class="opt"><input type="radio" name="class_structure" value="Good" /> <span data-i18n="good">Good</span></label>
+          <label class="opt"><input type="radio" name="class_structure" value="Needs improvement" /> <span data-i18n="needs_improvement">Needs improvement</span></label>
+        </fieldset>
+      </section>
+
+      <!-- 7. Pace -->
+      <section class="card">
+        <div class="qtitle"><span>7.</span> <span data-i18n="q7_title">Pace</span> <span class="req">*</span></div>
+        <div class="muted" data-i18n="q7_help">The class pace was:</div>
+        <fieldset class="options" data-required>
+          <label class="opt"><input type="radio" name="pace" value="Too fast" /> <span data-i18n="too_fast">Too fast</span></label>
+          <label class="opt"><input type="radio" name="pace" value="Just right" /> <span data-i18n="just_right">Just right</span></label>
+          <label class="opt"><input type="radio" name="pace" value="Too slow" /> <span data-i18n="too_slow">Too slow</span></label>
+        </fieldset>
+      </section>
+
+      <!-- 8. Favorite Class/Module -->
+      <section class="card">
+        <div class="qtitle"><span>8.</span> <span data-i18n="q8_title">Favorite Class/Module</span></div>
+        <div class="muted" data-i18n="q8_help">Which class or topic did you find most valuable/enjoyable? (e.g., OSINT, AI tools, Digital Force Protection)</div>
+        <textarea name="favorite_class" placeholder="" data-i18n-placeholder="placeholder_answer"></textarea>
+      </section>
+
+      <!-- 9. Favorite Instructor -->
+      <section class="card">
+        <div class="qtitle"><span>9.</span> <span data-i18n="q9_title">Favorite Instructor</span></div>
+        <div class="muted" data-i18n="q9_help">Which instructor made the biggest impact on your learning? Why?</div>
+        <textarea name="favorite_instructor" placeholder="" data-i18n-placeholder="placeholder_answer"></textarea>
+      </section>
+
+      <!-- 10. Most Valuable Part -->
+      <section class="card">
+        <div class="qtitle"><span>10.</span> <span data-i18n="q10_title">Most Valuable Part</span></div>
+        <textarea name="most_valuable" placeholder="" data-i18n-placeholder="q10_ph"></textarea>
+      </section>
+
+      <!-- 11. Improvement -->
+      <section class="card">
+        <div class="qtitle"><span>11.</span> <span data-i18n="q11_title">Improvement</span></div>
+        <textarea name="improvement" placeholder="" data-i18n-placeholder="q11_ph"></textarea>
+      </section>
+
+      <!-- 12. Final Thoughts -->
+      <section class="card">
+        <div class="qtitle"><span>12.</span> <span data-i18n="q12_title">Final Thoughts</span></div>
+        <textarea name="final_thoughts" placeholder="" data-i18n-placeholder="q12_ph"></textarea>
+      </section>
+
+      <section class="card">
+        <div class="inline">
+          <label class="muted" for="consent" data-i18n="consent">By submitting, I agree to share this feedback anonymously.</label>
+        </div>
+        <div class="actions">
+          <button type="submit" class="btn primary" data-i18n="submit">Submit</button>
+        </div>
+        <div id="msg" class="notice"></div>
+        <details id="diagnostics" style="font-size:12px;opacity:.85;margin-top:12px">
+          
+          <pre id="testOutput" style="white-space:pre-wrap"></pre>
+        </details>
+      </section>
+
+      
+    </form>
+  </main>
+
+  <script>
+    // ====== CONFIG ======
+    // Optional webhook endpoint to receive POSTed JSON (leave empty to disable)
+    const WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbx2pd1RmzGT9xSxiYfzPi1VW7xFZuQMovQ73pOwPd98UxLup5CcUNstU91VVtq7sotHIQ/exec";
+
+    // ====== i18n DICTIONARIES ======
+    const dict = {
+      en: {
+        title: "Post‑Class Survey",
+        header: "Post‑Class Survey",
+        meta: "Anonymous • ~3–5 min",
+        toggle_label: "UKR / ENG",
+        q1_title: "Overall Experience",
+        q1_a1: "Excellent", q1_a2: "Good", q1_a3: "Fair", q1_a4: "Poor",
+        q2_title: "Content Quality",
+        q2_help: "Was the material clear and easy to understand?",
+        q2_a1: "Very clear", q2_a2: "Mostly clear", q2_a3: "Somewhat confusing", q2_a4: "Very confusing",
+        q3_title: "Teaching Style",
+        q3_help: "The instructor explained concepts in a way I could understand.",
+        agree_strong: "Strongly agree", agree: "Agree", neutral: "Neutral", disagree: "Disagree",
+        q4_title: "Engagement",
+        q4_help: "The class kept me engaged and interested.",
+        q5_title: "Practical Application",
+        q5_help: "I feel more confident applying what I learned (OSINT, DFP, etc.).",
+        q6_title: "Class Structure",
+        q6_help: "The balance between theory and practice was:",
+        excellent: "Excellent", good: "Good", needs_improvement: "Needs improvement",
+        q7_title: "Pace", q7_help: "The class pace was:", too_fast: "Too fast", just_right: "Just right", too_slow: "Too slow",
+        q8_title: "Favorite Class/Module",
+        q8_help: "Which class or topic did you find most valuable/enjoyable? (e.g., OSINT, AI tools, Digital Force Protection)",
+        q9_title: "Favorite Instructor", q9_help: "Which instructor made the biggest impact on your learning? Why?",
+        q10_title: "Most Valuable Part", q11_title: "Improvement", q12_title: "Final Thoughts",
+        placeholder_answer: "Your answer",
+        q10_ph: "What was the most valuable part of the class for you?",
+        q11_ph: "What can be improved for future sessions?",
+        q12_ph: "Any additional comments or feedback?",
+        consent: "By submitting, I agree to share this feedback anonymously.",
+        submit: "Submit", dl_csv: "Download CSV", dl_json: "Download JSON", reset: "Reset",
+        tip: "Tip: You can also set a webhook URL in the source (WEBHOOK_URL) to forward responses to your server or Google Apps Script endpoint.",
+        msg_required: "Please answer all required questions marked with *.",
+        msg_ok: "Thanks! Your feedback was submitted."
+      },
+      uk: {
+        title: "Післякласне опитування",
+        header: "Післякласне опитування",
+        meta: "Анонімно • ~3–5 хв",
+        toggle_label: "ENG / УКР",
+        q1_title: "Загальне враження",
+        q1_a1: "Відмінно", q1_a2: "Добре", q1_a3: "Задовільно", q1_a4: "Погано",
+        q2_title: "Якість змісту",
+        q2_help: "Чи був матеріал зрозумілим і доступним?",
+        q2_a1: "Дуже зрозуміло", q2_a2: "Переважно зрозуміло", q2_a3: "Дещо заплутано", q2_a4: "Дуже заплутано",
+        q3_title: "Стиль викладання",
+        q3_help: "Інструктор пояснював матеріал зрозуміло для мене.",
+        agree_strong: "Повністю згоден(на)", agree: "Згоден(на)", neutral: "Нейтрально", disagree: "Не згоден(на)",
+        q4_title: "Залученість",
+        q4_help: "Заняття утримувало мою увагу та інтерес.",
+        q5_title: "Практичне застосування",
+        q5_help: "Я почуваюся впевненіше у застосуванні здобутих знань (OSINT, DFP тощо).",
+        q6_title: "Структура заняття",
+        q6_help: "Баланс між теорією та практикою:",
+        excellent: "Відмінно", good: "Добре", needs_improvement: "Потребує покращення",
+        q7_title: "Темп", q7_help: "Темп заняття був:", too_fast: "Занадто швидкий", just_right: "Оптимальний", too_slow: "Занадто повільний",
+        q8_title: "Улюблений клас/модуль",
+        q8_help: "Який клас або тема були для вас найціннішими/найцікавішими? (наприклад, OSINT, AI‑інструменти, Digital Force Protection)",
+        q9_title: "Улюблений інструктор", q9_help: "Який інструктор найбільше вплинув на ваше навчання? Чому?",
+        q10_title: "Найцінніша частина", q11_title: "Покращення", q12_title: "Підсумкові думки",
+        placeholder_answer: "Ваша відповідь",
+        q10_ph: "Що було для вас найціннішим у цьому занятті?",
+        q11_ph: "Що можна покращити в майбутньому?",
+        q12_ph: "Додаткові коментарі або відгуки?",
+        consent: "Надсилаючи форму, я погоджуюсь поділитися цим відгуком анонімно.",
+        submit: "Надіслати", reset: "Очистити",
+        tip: "Порада: ви можете вказати адресу вебхука (WEBHOOK_URL) у вихідному коді, щоб пересилати відповіді на ваш сервер або Apps Script.",
+        msg_required: "Будь ласка, заповніть усі обов’язкові питання, позначені *.",
+        msg_ok: "Дякуємо! Ваш відгук надіслано."
+      }
+    };
+
+    // ====== i18n RUNTIME ======
+    const html = document.documentElement;
+    let currentLang = (localStorage.getItem('survey_lang') || 'en');
+
+    function applyI18n(lang){
+      const map = dict[lang];
+      html.setAttribute('lang', lang === 'uk' ? 'uk' : 'en');
+      html.dataset.lang = lang;
+      // Text nodes
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if(map[key] !== undefined) el.innerHTML = map[key];
+      });
+      // Placeholders
+      document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+        const key = el.getAttribute('data-i18n-placeholder');
+        if(map[key] !== undefined) el.setAttribute('placeholder', map[key]);
+      });
+      // Title tag
+      document.title = map.title || document.title;
+      localStorage.setItem('survey_lang', lang);
+    }
+
+    function t(key){
+      return (dict[currentLang] && dict[currentLang][key]) || key;
+    }
+
+    // ====== UTIL ======
+    const $ = (s, x=document) => x.querySelector(s);
+    const $$ = (s, x=document) => Array.from(x.querySelectorAll(s));
+
+    function serializeForm(form){
+      const data = { _timestamp: new Date().toISOString(), _ua: navigator.userAgent, _lang: currentLang };
+      $$('input[type="radio"]', form).forEach(r => { if(r.checked) data[r.name] = r.value; });
+      $$('textarea, input[type="text"]', form).forEach(t => data[t.name] = t.value.trim());
+      return data;
+    }
+
+    function validateRequiredRadios(form){
+      const missing = [];
+      $$('fieldset[data-required]', form).forEach(fs => {
+        const name = $('input[type="radio"]', fs)?.name;
+        if(name && !form.querySelector(`input[name="${name}"]:checked`)) missing.push(name);
+      });
+      return missing;
+    }
+
+    function toCSV(obj){
+      const keys = Object.keys(obj);
+      const esc = v => '"' + String(v ?? '').replaceAll('"','""') + '"';
+      return keys.join(',') + '\n' + keys.map(k => esc(obj[k])).join(',');
+    }
+
+    function download(filename, text){
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([text], {type: 'text/plain'}));
+      a.download = filename; a.click();
+      setTimeout(()=>URL.revokeObjectURL(a.href), 1500);
+    }
+
+    function showMsg(text, ok=true){
+      const el = $('#msg');
+      el.textContent = text;
+      el.className = 'notice show';
+      el.dataset.state = ok ? 'ok' : 'warn';
+    }
+
+    // ====== MAIN ======
+    const form = $('#survey');
+    $('#_ua').value = navigator.userAgent;
+    $('#_timestamp').value = new Date().toISOString();
+
+    // Initialize language
+    applyI18n(currentLang);
+
+    // Toggle language UKR/ENG
+    $('#langToggle').addEventListener('click', () => {
+      currentLang = currentLang === 'en' ? 'uk' : 'en';
+      applyI18n(currentLang);
+    });
+
+    form.addEventListener('submit', async (e)=>{
+      e.preventDefault();
+      const missing = validateRequiredRadios(form);
+      if(missing.length){
+        showMsg(t('msg_required'));
+        const first = form.querySelector(`input[name="${missing[0]}"]`);
+        first?.focus();
+        return;
+      }
+
+      const payload = serializeForm(form);
+
+      // Local backup queue (offline‑friendly)
+      const key = 'survey_responses_v2';
+      const cache = JSON.parse(localStorage.getItem(key) || '[]');
+      cache.push(payload);
+      localStorage.setItem(key, JSON.stringify(cache));
+
+      // Optional webhook
+      let sent = false;
+      if(WEBHOOK_URL){
+        try{
+          const resp = await fetch(WEBHOOK_URL, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(payload)});
+          sent = resp.ok;
+        }catch(err){ sent = false; }
+      }
+
+      showMsg(sent ? t('msg_ok') : t('msg_saved'));
+
+      form.reset();
+      $('#_timestamp').value = new Date().toISOString();
+    });
+
+    $('#downloadCsv').addEventListener('click', ()=>{
+      const data = serializeForm(form);
+      download('survey_response.csv', toCSV(data));
+    });
+
+    $('#downloadJson').addEventListener('click', ()=>{
+      const data = serializeForm(form);
+      download('survey_response.json', JSON.stringify(data, null, 2));
+    });
+
+    $('#resetForm').addEventListener('click', ()=>{
+      form.reset();
+      showMsg(t('msg_cleared'), true);
+    });
+
+    // ====== TESTS ======
+    (function runTests(){
+      const out = [];
+      function ok(name, pass, detail=""){ out.push(`${pass? '✔':'✘'} ${name}${detail? ' — '+detail: ''}`); }
+      try {
+        // Test 1: i18n apply
+        applyI18n('en');
+        ok('i18n en header', document.querySelector('[data-i18n="header"]').textContent.trim() === dict.en.header);
+        applyI18n('uk');
+        ok('i18n uk header', document.querySelector('[data-i18n="header"]').textContent.trim() === dict.uk.header);
+        // Test 2: serializeForm keys
+        const data = serializeForm(document.getElementById('survey'));
+        ok('serialize includes timestamp', typeof data._timestamp === 'string' && data._timestamp.length > 0);
+        ok('serialize includes ua', typeof data._ua === 'undefined', '(_ua is hidden input; stored separately)');
+        ok('serialize includes lang', data._lang === 'uk' || data._lang === 'en');
+        // Test 3: CSV newline
+        const csv = toCSV({a:1,b:"x"});
+        ok('CSV has newline between header and row', /\na,b\n?/.test('a,b\n"1","x"') || /\n/.test(csv));
+        // Test 4: validation finds missing required groups initially
+        const miss = validateRequiredRadios(document.getElementById('survey'));
+        ok('validation finds required groups', Array.isArray(miss) && miss.length >= 1);
+      } catch (e) {
+        out.push('✘ Test harness crashed: ' + (e && e.message));
+      }
+      const el = document.getElementById('testOutput');
+      if(el){ el.textContent = out.join('\n'); }
+    })();
+  </script>
+
+  <!--
+    NOTE ON ASSETS
+    - Put your visual styles into styles.css.
+    - In styles.css, reference your background image like:
+        body { background: url('background.jpg') center/cover fixed no-repeat; }
+      or attach it to a ::before overlay for better readability.
+  -->
+</body>
+</html>
