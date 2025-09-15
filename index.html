@@ -156,8 +156,15 @@
   </main>
 
   <script>
-    // ====== CONFIG ======
-    // Optional webhook endpoint to receive POSTed JSON (leave empty to disable)
+    document.addEventListener('contextmenu', e => e.preventDefault());
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'F12' ||
+          (e.ctrlKey && e.shiftKey && (e.key === 'I' || e.key === 'J')) ||
+          (e.ctrlKey && e.key === 'U')) {
+        e.preventDefault();
+        return false;
+      }
+    });
     const WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbx2pd1RmzGT9xSxiYfzPi1VW7xFZuQMovQ73pOwPd98UxLup5CcUNstU91VVtq7sotHIQ/exec";
 
     // ====== i18n DICTIONARIES ======
@@ -402,3 +409,4 @@
 </body>
 
 </html>
+
